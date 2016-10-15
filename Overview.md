@@ -42,9 +42,9 @@ In no particular priority order:
 
 The complete tar archive of the project can be downloaded [here](http://www.opencores.org/download,opengfx430) (OpenCores account required).
 
-The following SVN command can be run from a console (or [GUI](http://www.syntevo.com/smartsvn/index.html)):
+The following GIT command can be run from a console:
 
- `svn export http://opencores.org/ocsvn/opengfx430/opengfx430/trunk/ opengfx430` |
+ `git clone https://github.com/olgirard/opengfx430.wiki.git` |
 
 ### ChangeLog
 
